@@ -1,17 +1,17 @@
 
 | cipher            | done?|
 |-------------------|----|
-| atbash            |✅    |
-| caesar            |  ✅  |
-| aristo w/ hint    |    |
-| aristo w/o hint   |    ✅|
+| atbash            |✅  |
+| caesar            |✅  |
+| aristo w/ hint    |✅  |
+| aristo w/o hint   |✅  |
 | aristo w/ error   |    |
-| patristo w/ hint  |    |
-| patristo w/o hint |✅    |
-| affine            |  ✅  |
-| vigenère          |    ✅|
+| patristo w/ hint  |✅  |
+| patristo w/o hint |✅  |
+| affine            |✅  |
+| vigenère          |✅  |
 | baconian          |    |
-| xenocrypt         |✅    |
+| xenocrypt         |✅  |
 | hill              |    |
 | running key       |    |
 | rsa               |    |
