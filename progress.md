@@ -10,7 +10,7 @@
 | patristo w/o hint |✅  |
 | affine            |✅  |
 | vigenère          |✅  |
-| baconian          |    |
+| baconian          |✅  |
 | xenocrypt         |✅  |
 | hill              |    |
 | running key       |    |
