@@ -15,5 +15,5 @@
 | hill              |    |
 | running key       |    |
 | rsa               |    |
-| k1 encoding       |    |
-| k2 encoding       |    |
+| k1 encoding       |✅  |
+| k2 encoding       |✅  |
