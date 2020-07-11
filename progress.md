@@ -9,7 +9,7 @@
 | patristo w/ hint  |✅  |
 | patristo w/o hint |✅  |
 | affine            |✅  |
-| vigenère          |✅  |
+| vigenère          |    |
 | baconian          |✅  |
 | xenocrypt         |✅  |
 | hill              |    |
