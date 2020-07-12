@@ -5,7 +5,7 @@
 | caesar            |✅  |
 | aristo w/ hint    |✅  |
 | aristo w/o hint   |✅  |
-| aristo w/ error   |    |
+| aristo w/ error   |✅  |
 | patristo w/ hint  |✅  |
 | patristo w/o hint |✅  |
 | affine            |✅  |
