@@ -11,7 +11,7 @@
 | affine            |✅  |
 | vigenère          |    |
 | baconian          |✅  |
-| xenocrypt         |✅  |
+| xenocrypt         |✅ (translation broken)  |
 | hill              |    |
 | running key       |    |
 | rsa               |    |
