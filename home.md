@@ -1,3 +1,3 @@
 Welcome to the codebusters wiki!
 
-[progress tracker](https://github.com/mobiusdonut/codebusters/wiki/progress)
+[progress tracker](https://github.com/ravidosa/codebusters/wiki/progress)
